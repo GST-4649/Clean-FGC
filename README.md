@@ -46,7 +46,7 @@ that code for you. No Prime Gaming, no Microsoft or Legacy Games contact.
 ## Install on Chrome
 
 1. Go to the [Releases page](https://github.com/GST-4649/Clean-FGC/releases)
-   and download `Clean-FGC-chrome.zip` from the Assets section of the latest
+   and download `Clean-FGC-chrome.zip` from the Download section of the latest
    release.
 2. Extract the zip into a folder you will keep, for example
    `Documents\Clean-FGC`. Chrome runs the extension from that folder, it does
@@ -70,7 +70,7 @@ Clean-FGC name in the popup header. Same content, same settings, tab sized.
 Chrome may warn about developer mode extensions on startup. That is normal
 for unpacked installs. Loaded this way, Clean-FGC never auto updates.
 
-Optional check: `SHA256SUMS.txt` in the release Assets holds the SHA256
+Optional check: `SHA256SUMS.txt` in the release Download section holds the SHA256
 fingerprint of the zip. If you hash your download and it matches, the file
 arrived exactly as published, nothing swapped or corrupted.
 
