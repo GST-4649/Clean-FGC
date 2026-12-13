@@ -16,9 +16,7 @@ interface GeckoSettings {
 }
 
 const GECKO_SETTINGS: GeckoSettings = {
-  // Own id, not upstream's: a signed Clean-FGC must never replace or
-  // update over the upstream add-on in Firefox.
-  id: 'clean-fgc@gst-4649.github.io',
+  id: '{116f2aed-395e-42cd-8bf1-1b221519911d}',
   // declarativeNetRequestWithHostAccess (the Luna lookup's Origin rewrite)
   // needs Firefox 113.
   strict_min_version: '113.0',
