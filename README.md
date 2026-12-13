@@ -64,9 +64,6 @@ that code for you. No Prime Gaming, no Microsoft or Legacy Games contact.
    popup if you want them; each asks for site access once. First automatic
    claim runs 30 minutes after install.
 
-Prefer a full tab over the tiny popup? Click **Open full page** next to the
-Clean-FGC name in the popup header. Same content, same settings, tab sized.
-
 Chrome may warn about developer mode extensions on startup. That is normal
 for unpacked installs. Loaded this way, Clean-FGC never auto updates.
 

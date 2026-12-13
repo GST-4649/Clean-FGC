@@ -1079,39 +1079,3 @@ button.health-status:hover {
   text-decoration: underline;
 }
 
-/* Full page (options entrypoint sets the class): same app, tab sized.
-   Centered column, page scrolls, no popup caps. */
-.full-page body {
-  width: min(560px, 100%);
-  margin: 0 auto;
-}
-
-.full-page #root {
-  max-height: none;
-  overflow: visible;
-}
-
-/* Open full page, next to the name in the header. */
-.app-title-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.open-full-page {
-  flex: none;
-  padding: 2px 8px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--surface);
-  color: var(--muted);
-  font-size: 11.5px;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-}
-
-.open-full-page:hover {
-  color: var(--text);
-  border-color: var(--brand);
-}
