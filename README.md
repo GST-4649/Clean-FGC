@@ -39,6 +39,10 @@ host access the first time they are enabled.
 - Microsoft redeem: https://account.microsoft.com/billing/redeem
 - Legacy Games: https://legacygames.com/ (sign in from the account menu)
 
+Microsoft and Legacy Games are not claim platforms. Prime Gaming sometimes
+gives a code for one of them instead of a direct claim, and Clean-FGC redeems
+that code for you. No Prime Gaming, no Microsoft or Legacy Games contact.
+
 ## Install on Chrome
 
 1. Go to the [Releases page](https://github.com/GST-4649/Clean-FGC/releases)
