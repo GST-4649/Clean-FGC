@@ -5,7 +5,8 @@ copy of [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-gam
 at commit `0608d7393505831929d94db11e79ff458ad08ded` (version 4.2.0), kept
 under our own GitHub so it never auto updates.
 
-"Clean" means the reporting paths are removed from the code, not blocked:
+"Clean" means the reporting paths are removed from the code, better than
+blocked: the code is gone, so there is nothing left that could phone home.
 
 - No welcome tab on install
 - No uninstall page or uninstall reporting
