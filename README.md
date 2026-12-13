@@ -1,6 +1,6 @@
 # Clean-FGC
 
-Clean-FGC is the **Clean Free Game Claimer**: a private, reporting-stripped
+Clean-FGC is the **Clean Free Game Claimer**: a reporting-stripped
 copy of [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)
 at commit `0608d7393505831929d94db11e79ff458ad08ded` (version 4.2.0), kept
 under our own GitHub so it never auto updates.
@@ -38,7 +38,35 @@ host access the first time they are enabled.
 - Microsoft redeem: https://account.microsoft.com/billing/redeem
 - Legacy Games: https://legacygames.com/ (sign in from the account menu)
 
-## Build and load
+## Install on Chrome
+
+1. Go to the [Releases page](https://github.com/GST-4649/Clean-FGC/releases)
+   and download `Clean-FGC-chrome.zip` from the Assets section of the latest
+   release.
+2. Extract the zip into a folder you will keep, for example
+   `Documents\Clean-FGC`. Chrome runs the extension from that folder, it does
+   not copy it in, so do not delete, move, or rename the folder afterwards.
+3. Open Chrome and go to `chrome://extensions`.
+4. Turn on **Developer mode** with the toggle at the top right.
+5. Click **Load unpacked** at the top left.
+6. Pick the folder you extracted in step 2, the folder that contains
+   `manifest.json`. Pick the folder itself, not the zip file and not a file
+   inside the folder.
+7. Clean-FGC shows up in the extensions list. Click the puzzle piece icon in
+   the toolbar and pin it.
+8. Sign in to each platform in the same Chrome profile, links above. Steam
+   and Epic are on by default. Enable GOG, IndieGala, and Prime Gaming in the
+   popup if you want them; each asks for site access once. First automatic
+   claim runs 30 minutes after install.
+
+Chrome may warn about developer mode extensions on startup. That is normal
+for unpacked installs. Loaded this way, Clean-FGC never auto updates.
+
+Optional check: `SHA256SUMS.txt` in the release Assets holds the SHA256
+fingerprint of the zip. If you hash your download and it matches, the file
+arrived exactly as published, nothing swapped or corrupted.
+
+## Build from source
 
 ```sh
 cd wxt-dev-wxt
@@ -48,10 +76,9 @@ npm test
 npm run build
 ```
 
-Load `wxt-dev-wxt/dist/chrome-mv3` as an unpacked extension:
-`chrome://extensions`, enable Developer mode, "Load unpacked". Loaded this
-way it never auto updates. Updating means reviewing the upstream diff,
-merging it here by hand, rebuilding, and reloading.
+Then load `wxt-dev-wxt/dist/chrome-mv3` with the same Load unpacked steps
+above. Updating means reviewing the upstream diff, merging it here by hand,
+rebuilding, and reloading.
 
 ## License
 
