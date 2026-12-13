@@ -18,7 +18,15 @@ function PopupHeader() {
         <header className="app-header">
             <img className="app-logo" src="/icon/48.png" alt=""/>
             <div className="app-title">
-                <h1>Clean-FGC</h1>
+                <div className="app-title-row">
+                    <h1>Clean-FGC</h1>
+                    {!window.location.pathname.includes("options") && (
+                        <button type="button" className="open-full-page"
+                                onClick={() => browser.runtime.openOptionsPage()}>
+                            Open full page
+                        </button>
+                    )}
+                </div>
                 <p>
                     {counter !== undefined && claimedCountLabel(counter ?? 0)}
                     {isClaiming && <span className="app-claiming"> · {runStatusLabel(listOnly, progress)}</span>}
