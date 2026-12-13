@@ -74,6 +74,19 @@ Optional check: `SHA256SUMS.txt` in the release Assets holds the SHA256
 fingerprint of the zip. If you hash your download and it matches, the file
 arrived exactly as published, nothing swapped or corrupted.
 
+## Other browsers
+
+- **Edge, Brave, Opera, Vivaldi, Arc:** same `Clean-FGC-chrome.zip`, same
+  steps. Open the extensions page (`edge://extensions`, `brave://extensions`,
+  `opera://extensions`), turn on Developer mode, Load unpacked, pick the
+  extracted folder.
+- **Firefox:** use `Clean-FGC-firefox.zip`. Extract it, open
+  `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**,
+  and pick `manifest.json` inside the extracted folder. Temporary means
+  Firefox removes it when the browser closes. A permanent Firefox install
+  needs Mozilla signing, which Clean-FGC does not have yet. Firefox for
+  Android 120+ is supported by the same build once signed.
+
 ## Build from source
 
 ```sh
